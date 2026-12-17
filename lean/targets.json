@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010311-AA0A-MinimumDensityOfMonochromaticThreeTermProgressions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e670f0fd8f999eefeb527074b23a32190280be0069e39677fa3c3698a866bb8d",
+      "source": {
+        "revision": "b578c69aa293711d4b368575d6b20081514e5323",
+        "path": "README.md",
+        "sha256": "4b23d940388be4faeca2cc47944393da7f7c5889b09b019f379301bdbb392596",
+        "authors": [
+          "Pablo A. Parrilo",
+          "Aaron Robertson",
+          "Dan Saracino"
+        ],
+        "locator": "arXiv:math/0609532v2, page 8, Section 5, final paragraph on the sharpness of Theorem 5. Theorem 5 is on page 7.",
+        "prior_credit": "Ron Graham asked for the three-term asymptotic constant in 1999. Parrilo, Robertson and Saracino established bounds and proposed that their upper bound was sharp. Carlos Toledo later gave a computer-assisted argument for the full limiting value. Chandler Snively’s project formalized the exact lower-limit statement, crediting Toledo for the mathematics."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $V(n)$ be the minimum, over all two-colourings of $\\{1,\\ldots,n\\}$, of the number of monochromatic three-term arithmetic progressions. Parrilo, Robertson and Saracino conjectured that the upper bound from their twelve-block colouring is asymptotically sharp. Is it true that\n\n$$\\liminf_{n\\to\\infty}\\frac{V(n)}{n^2}=\\frac{117}{2192}\\,?$$\n\nTheir upper bound gives $\\limsup_{n\\to\\infty}V(n)/n^2\\leq 117/2192$. Thus the stated equality is equivalent to $V(n)=\\bigl(\\frac{117}{2192}+o(1)\\bigr)n^2$ as $n\\to\\infty$.",
+          "title": "Parrilo, Robertson and Saracino’s conjecture on the minimum density of monochromatic three-term arithmetic progressions",
+          "value": "A formal statement fixes the positive-difference counting convention and the normalization by the square of the interval length. It gives the sharp lower guarantee to be checked against the twelve-block construction."
+        },
+        "zh": {
+          "statement": "令 $V(n)$ 为 $\\{1,\\ldots,n\\}$ 的所有二染色中单色三项等差数列个数的最小值。Parrilo、Robertson 和 Saracino 猜测，他们用十二个色块构造得到的上界在渐近意义下是最优的。下式是否成立？\n\n$$\\liminf_{n\\to\\infty}\\frac{V(n)}{n^2}=\\frac{117}{2192}\\,?$$\n\n他们的上界给出 $\\limsup_{n\\to\\infty}V(n)/n^2\\leq 117/2192$。因此，上述等式等价于 $n\\to\\infty$ 时 $V(n)=\\bigl(\\frac{117}{2192}+o(1)\\bigr)n^2$。",
+          "title": "Parrilo、Robertson 和 Saracino 关于单色三项等差数列最小密度的猜想",
+          "value": "形式化明确了只按正公差计数，以及用区间长度的平方归一化。它给出了与十二块染色的上界相匹配、可核验的下界目标。"
+        }
+      }
+    }
+  }
 }
